@@ -3,14 +3,14 @@ Contributors: meloniq
 Donate link: https://blog.meloniq.net/donate/
 Tags: bar, language, language bar, flags, europe, americas, asia, australia, africa, language selector
 Requires at least: 4.9
-Tested up to: 7.0
+Tested up to: 7.2
 Stable tag: 1.2.0
 
 Displays bar with configurable language flags to other language versions of Your website.
 
 == Description ==
 
-This plugin disable standard WordPress bar in the top of website, and display similar bar but with configurable language flags to other language versions of your website (or display both bars). 
+This plugin disable standard WordPress bar in the top of website, and display similar bar but with configurable language flags to other language versions of your website (or display both bars).
 
 In administrative panel you see names of countries in English (or your native language), but on your website names of countries are displayed in thier native language.
 Example: Germany (in backend), Deutschland (in frontend)
